@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aitrix-client"
+version = "0.1.0"
+description = "Name reserved by Aitrix (https://aitrix.ai) to prevent confusion — installs the canonical Aitrix Python SDK (aitrix-sdk-py)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "Apache-2.0"
+authors = [{name = "Aitrix", email = "info@aitrix.ai"}]
+dependencies = ["aitrix-sdk-py"]
+
+[project.urls]
+Homepage = "https://aitrix.ai"
+Repository = "https://github.com/aitrixsecurity/aitrix-sdk-py"
+
+[tool.setuptools]
+packages = []
